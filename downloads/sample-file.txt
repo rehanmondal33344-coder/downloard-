@@ -1,2 +1,0 @@
-This is a sample downloadable file.
-Replace or delete this file in the `downloads/` folder on GitHub with any file you want visitors to download!
